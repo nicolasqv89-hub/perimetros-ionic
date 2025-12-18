@@ -1,0 +1,34 @@
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Triángulo Escaleno</ion-card-title>
+  </ion-card-header>
+
+  <ion-card-content>
+    <ion-item>
+      <ion-label position="stacked">Lado A</ion-label>
+      <ion-input type="number" [(ngModel)]="ladoA"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Lado B</ion-label>
+      <ion-input type="number" [(ngModel)]="ladoB"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Lado C</ion-label>
+      <ion-input type="number" [(ngModel)]="ladoC"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" (click)="calcular()">
+      Calcular perímetro
+    </ion-button>
+
+    <ion-card *ngIf="resultado" style="margin-top: 10px;">
+      <ion-card-content>
+        {{ resultado }}
+      </ion-card-content>
+    </ion-card>
+
+    <ion-img src="assets/images/triangulo.png"></ion-img>
+  </ion-card-content>
+</ion-card>

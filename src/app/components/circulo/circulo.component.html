@@ -1,0 +1,26 @@
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Círculo</ion-card-title>
+  </ion-card-header>
+
+  <ion-card-content>
+
+    <ion-item>
+      <ion-label position="stacked">Radio</ion-label>
+      <ion-input type="number" [(ngModel)]="radio"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" (click)="calcular()">
+      Calcular perímetro
+    </ion-button>
+
+    <ion-card *ngIf="resultado" style="margin-top: 15px">
+      <ion-card-content>
+        {{ resultado }}
+      </ion-card-content>
+    </ion-card>
+
+    <ion-img src="assets/images/circulo.png"></ion-img>
+
+  </ion-card-content>
+</ion-card>
